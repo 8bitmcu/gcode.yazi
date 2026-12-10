@@ -11,6 +11,8 @@ JPG and QOI thumbnails. When a file has several thumbnails (e.g. a small one for
 a large one for the printer screen), the largest is shown. Thumbnails are stored in Yazi's preview
 cache, so each file is only decoded once until it changes.
 
+![gcode_preview](gcode_preview.png)
+
 ## Requirements
 
 - Yazi v26.x or newer
